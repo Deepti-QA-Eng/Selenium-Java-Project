@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-16T15:08:22 IST" name="Default suite" finished-at="2025-10-16T15:08:48 IST" duration-ms="25696">
+  <suite started-at="2025-10-16T17:23:02 IST" name="Default suite" finished-at="2025-10-16T17:23:27 IST" duration-ms="24949">
     <groups>
     </groups>
-    <test started-at="2025-10-16T15:08:22 IST" name="Default test" finished-at="2025-10-16T15:08:48 IST" duration-ms="25696">
+    <test started-at="2025-10-16T17:23:02 IST" name="Default test" finished-at="2025-10-16T17:23:27 IST" duration-ms="24949">
       <class name="Test2.TestScannerCases">
-        <test-method is-config="true" signature="run_driver()[pri:0, instance:Test2.TestScannerCases@158a8276]" started-at="2025-10-16T15:08:22 IST" name="run_driver" finished-at="2025-10-16T15:08:30 IST" duration-ms="8112" status="PASS">
+        <test-method is-config="true" signature="run_driver()[pri:0, instance:Test2.TestScannerCases@158a8276]" started-at="2025-10-16T17:23:02 IST" name="run_driver" finished-at="2025-10-16T17:23:10 IST" duration-ms="7641" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- run_driver -->
-        <test-method signature="handlePopupTest()[pri:0, instance:Test2.TestScannerCases@158a8276]" started-at="2025-10-16T15:08:30 IST" name="handlePopupTest" finished-at="2025-10-16T15:08:31 IST" duration-ms="653" status="PASS">
+        <test-method signature="handlePopupTest()[pri:0, instance:Test2.TestScannerCases@158a8276]" started-at="2025-10-16T17:23:10 IST" name="handlePopupTest" finished-at="2025-10-16T17:23:10 IST" duration-ms="445" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- handlePopupTest -->
-        <test-method signature="lottie_element()[pri:0, instance:Test2.TestScannerCases@158a8276]" started-at="2025-10-16T15:08:31 IST" name="lottie_element" finished-at="2025-10-16T15:08:39 IST" duration-ms="8200" status="PASS">
+        <test-method signature="lottie_element()[pri:0, instance:Test2.TestScannerCases@158a8276]" started-at="2025-10-16T17:23:10 IST" name="lottie_element" finished-at="2025-10-16T17:23:19 IST" duration-ms="8251" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- lottie_element -->
-        <test-method signature="openAccountClickTest()[pri:0, instance:Test2.TestScannerCases@158a8276]" started-at="2025-10-16T15:08:39 IST" name="openAccountClickTest" finished-at="2025-10-16T15:08:48 IST" duration-ms="8685" status="PASS">
+        <test-method signature="openAccountClickTest()[pri:0, instance:Test2.TestScannerCases@158a8276]" started-at="2025-10-16T17:23:19 IST" name="openAccountClickTest" finished-at="2025-10-16T17:23:27 IST" duration-ms="8569" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openAccountClickTest -->

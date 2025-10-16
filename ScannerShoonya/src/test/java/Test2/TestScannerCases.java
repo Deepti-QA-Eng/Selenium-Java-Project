@@ -34,7 +34,7 @@ public class TestScannerCases {
 		homepage.openanAccountclick_Button(); // clicks o"Open an Account"
 		System.out.println("Open an account clicked successfully.");
 		Thread.sleep(8000);
-		driver.quit();
+
 	}
 
 	@Test
@@ -42,6 +42,7 @@ public class TestScannerCases {
 		homepage.getearlyAccess_button();
 		System.out.println("early access successfully");
 		Thread.sleep(8000);
+		driver.quit();
 	}
 
 }
