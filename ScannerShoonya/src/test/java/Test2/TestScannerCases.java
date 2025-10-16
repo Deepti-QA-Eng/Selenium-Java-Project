@@ -22,24 +22,24 @@ public class TestScannerCases {
 		homepage = new HomePage(driver);
 	}
 
-	@Test(priority = 1)
+	@Test
 	public void handlePopupTest() {
 		homepage.handlePopupAndClickLater(); // handles popup if present
 		System.out.println("Popup handled successfully.");
 
 	}
 
-	@Test(priority = 2)
+	@Test
 	public void openAccountClickTest() throws InterruptedException {
-		homepage.openanAccountclick_Button(); // clicks on "Open an Account"
+		homepage.openanAccountclick_Button(); // clicks o"Open an Account"
 		System.out.println("Open an account clicked successfully.");
 		Thread.sleep(8000);
 		driver.quit();
 	}
 
-	@Test(priority = 3)
+	@Test
 	public void lottie_element() throws InterruptedException {
-		homepage.earlyAccess_button();
+		homepage.getearlyAccess_button();
 		System.out.println("early access successfully");
 		Thread.sleep(8000);
 	}

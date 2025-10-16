@@ -16,7 +16,7 @@ public class HomePage {
 	By iframe_popup = By.id("webpush-onsite"); // replace with actual iframe ID if different
 	By IllDoThisLater_Button = By.cssSelector("button#deny.button.close");
 	HomePage homepage;
-	By lottie_element = By.xpath("//path[contains(@stroke,'rgb(108,232,144)')]");
+	By lottie_element = By.xpath("//button[@aria-label='Get Started']");
 
 	public HomePage(WebDriver driver) {
 		this.driver = driver;
@@ -47,14 +47,9 @@ public class HomePage {
 		System.out.println("openanAccount button clicked successfully.");
 	}
 
-	public void switch_window() throws InterruptedException {
-		driver.switchTo().window(windowList.get(1));
-		System.out.println("Switched back to parent window.");
-
-	}
-
-	public void earlyAccess_button() throws InterruptedException {
-		driver.findElement(lottie_element).click();
+	public void getearlyAccess_button() throws InterruptedException {
+		driver.findElement(By.xpath("//button[@aria-label='Get Started']")).click();
 		System.out.println("Click Early Access button successfully");
 	}
+
 }
