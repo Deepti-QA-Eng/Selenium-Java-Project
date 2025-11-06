@@ -49,7 +49,7 @@ public class TestScannerCases {
 	@Test
 	public void testSensAIIcon() throws InterruptedException {
 		// Step 1: Verify SensAI icon is displayed
-		Assert.assertEquals(homepage.SensAI_button(), "❌ SensAI icon is not displayed!");
+		Assert.assertTrue(homepage.SensAI_button(), "❌ SensAI icon is not displayed!");
 
 		// Step 2: Click the SensAI icon
 		homepage.SensAI_button();
